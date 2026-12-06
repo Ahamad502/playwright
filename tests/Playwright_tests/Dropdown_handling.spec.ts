@@ -1,4 +1,4 @@
-import {test,expect,chromium} from "@playwright/test"
+import { test ,expect} from "@playwright/test"
 
 test("dropdown handling",async({page})=>{
 
@@ -20,8 +20,17 @@ test("dropdown handling",async({page})=>{
 
     //await page.waitForTimeout(3000)
 
-    await page.goto("file:///c%3A/Users/jahamaab/OneDrive%20-%20Johnson%20Controls/Desktop/PlaywrightAutomation/ecomerce.html#")
-    await page.getByText("🛒 Double Click Me").dblclick()
+    //await page.goto("file:///C:/Users/ahama/Desktop/Playwright/tests/ecommerce.html#")
+    //await page.locator("#allMenu").hover()
+    //await page.locator("#clickPracticeLink").click()
+    //await page.getByText("🛒 Double Click Me").dblclick()
+    //await page.waitForTimeout(5000)
+
+
+    await page.goto("file:///C:/Users/ahama/Desktop/Playwright/tests/ecommerce.html#")
+    await page.locator("#allMenu").hover()
+    await page.locator("#clickPracticeLink").click()
+    await page.locator("#singleClickButton").click({button:"right"})
     await page.waitForTimeout(5000)
    
 })
